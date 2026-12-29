@@ -181,10 +181,10 @@ runs:
     
     - name: Commit Changes
       env:
-        GIT_AUTHOR_NAME: Beez Innovation Labs
-        GIT_COMMITTER_NAME: Beez Innovation Labs
-        GIT_AUTHOR_EMAIL: github@beezlabs.com
-        GIT_COMMITTER_EMAIL: github@beezlabs.com
+        GIT_AUTHOR_NAME: Somil Nandan
+        GIT_COMMITTER_NAME: Somil Nandan
+        GIT_AUTHOR_EMAIL: 32505788+dharmalife3@users.noreply.github.com
+        GIT_COMMITTER_EMAIL: 32505788+dharmalife3@users.noreply.github.com
       run: |
         git add -A
         git diff-index --quiet HEAD || git commit -m "$COMMIT_MESSAGE"
